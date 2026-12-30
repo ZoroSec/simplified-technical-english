@@ -10,13 +10,13 @@
 
 ## Before / After Comparison
 
-Example question: *Why does my React component re-render when I pass an inline object?*
+Example question: *How do I fix a detached HEAD in Git without losing my commits?*
 
-| Normal AI Prose | Caveman Style | STE Style |
+| Normal AI Prose *(86 words · max 27w/sentence)* | Caveman Style *(28 words · max 10w/sentence)* | STE Style *(53 words · max 13w/sentence)* |
 | --- | --- | --- |
-| "It is important to note that passing an inline object literal as a prop will generally cause the child component to re-render unnecessarily, because JavaScript utilizes referential equality and consequently creates a brand-new object reference every time the parent executes. In order to mitigate this issue, you should consider leveraging the `useMemo` hook so that the reference stays stable across renders." | "Inline object = new ref every render. Breaks shallow compare. Child re-renders. Wrap in `useMemo`." | "Each parent render creates a new object reference for an inline object prop. Shallow comparison treats the new reference as a changed prop, so the child component re-renders. Wrap the object in `useMemo` to keep the same reference between renders." |
+| Sure, I can help you with that! When you're in a detached HEAD state, any new commits you make aren't attached to a branch, so they could eventually get garbage-collected if you switch away. First, you'll want to create a new branch at your current commit by running `git branch rescue-branch`. Once that's done, you can safely switch over to it with `git switch rescue-branch`. Alternatively, if you'd prefer to keep those commits on `main`, switch back to `main` and merge `rescue-branch` in. Hope this helps! | Detached HEAD commits drop on branch switch. Save them now:<br>1. `git branch rescue-branch`<br>2. `git switch rescue-branch`<br>To put on `main`, switch to `main` and merge `rescue-branch`. | A detached HEAD does not attach new commits to a branch. Save the commits before you change branches:<br>1. Run `git branch rescue-branch` to save the current commit.<br>2. Run `git switch rescue-branch` to move to the new branch.<br>3. If you want the commits on `main`, switch to `main` and merge `rescue-branch`. |
 
-**Note:** STE optimizes for **unambiguous clarity and safety**, not minimal token count. Unlike fragment-based styles such as Caveman, STE keeps complete grammar and articles so every instruction has only one possible meaning.
+**Note:** These illustrative samples show word counts (not a multi-model token benchmark). STE optimizes for **unambiguous clarity and safety**, not minimal token count. Unlike fragment-based styles such as Caveman, STE keeps complete grammar and articles so every instruction has only one possible meaning. See more examples in [skills/ste/references/examples.md](skills/ste/references/examples.md).
 
 ## Quick Install
 
