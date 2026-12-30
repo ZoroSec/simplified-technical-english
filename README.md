@@ -50,6 +50,10 @@ See [INSTALL.md](INSTALL.md) for all agent-specific options, dry-run flags, and 
 
 ## How to Use
 
+> **Session persistence:** When you call `/ste`, the agent writes **every reply** in that chat in STE. The mode stays on for the rest of that chat until you turn it off.
+
+Say `/ste`, `"ste mode"`, `"use ste"`, `"asd-ste100"`, or `"simplified technical english"` to turn STE on. You do not need to repeat the command on each message.
+
 This repository ships four Agent Skills:
 
 | Skill | Command | Purpose |
@@ -68,7 +72,7 @@ This repository ships four Agent Skills:
 
 ### Deactivate
 
-Say `"stop ste"`, `"ste off"`, or `"normal mode"` to return to default responses.
+Say `"stop ste"`, `"ste off"`, or `"normal mode"` to stop STE mode and return to default responses.
 
 ## Compatibility Matrix
 
