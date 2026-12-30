@@ -1,0 +1,22 @@
+{
+  "name": "ste",
+  "description": "Simplified Technical English (STE) writing, rewrite, and review skills inspired by ASD-STE100.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ZoroSec",
+    "url": "https://github.com/ZoroSec/simplified-technical-english"
+  },
+  "homepage": "https://github.com/ZoroSec/simplified-technical-english",
+  "repository": "https://github.com/ZoroSec/simplified-technical-english",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ste",
+    "simplified-technical-english",
+    "asd-ste100",
+    "technical-writing",
+    "clarity",
+    "documentation",
+    "controlled-english"
+  ],
+  "skills": "./skills/"
+}

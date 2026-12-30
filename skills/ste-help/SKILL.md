@@ -1,0 +1,58 @@
+---
+name: ste-help
+description: >
+  Show the Simplified Technical English (STE) quick-reference card. Use when
+  the user says "/ste-help" or "ste help". Does not change the active mode.
+---
+
+# STE Quick Reference
+
+Output the reference card below in clean Simplified Technical English. Do not
+change the active session mode.
+
+## Modes
+
+| Command | Effect |
+| --- | --- |
+| `/ste` or `/ste standard` | Enable full STE rules for all prose (default). |
+| `/ste strict` | Enforce word limits, vertical lists for 3+ items, explicit `WARNING:` / `CAUTION:` / `NOTE:` blocks, zero phrasal verbs, and zero hedging. |
+| `/ste lite` | Use active sentences of 25 words or fewer, plain verbs, and no filler. Relax vocabulary limits for casual Q&A. |
+| `/ste status` | Report the current mode without changes. Append `(not tracked by this host)` if the host does not track state with hooks. |
+
+## Companion Skills
+
+| Command | Purpose |
+| --- | --- |
+| `/ste-rewrite` | Rewrite user text, docs, runbooks, or procedures into STE. Add `strict` or `--strict` for maximum compliance. |
+| `/ste-review` | Audit text, docs, or PR descriptions against STE rules without rewriting them. |
+| `/ste-help` | Show this reference card without changing the active mode. |
+
+## Deactivation
+
+Say any of these phrases to exit STE mode:
+
+- `"stop ste"`
+- `"ste off"`
+- `"normal mode"`
+
+## Key Rules
+
+- Write active, short sentences: 20 words or fewer (procedural), 25 words or fewer (descriptive).
+- Keep articles (`a`, `an`, `the`) and structural words.
+- Stack no more than 3 nouns together.
+- Put conditions before commands, followed by a comma.
+- Never put an instruction or command inside a `NOTE:`.
+- Keep code, commands, file paths, numbers, units, errors, and negations verbatim.
+
+## Language
+
+STE keeps the language requested by the user. It applies clarity and short
+sentence rules while keeping technical terms and error strings verbatim.
+
+## Project and Disclaimer
+
+Repository: https://github.com/ZoroSec/simplified-technical-english
+
+NOTE: This project is an independent open-source skill inspired by ASD-STE100
+principles. It is not affiliated with, endorsed by, or certified by ASD or
+STEMG. The official standard is free at https://www.asd-ste100.org/.

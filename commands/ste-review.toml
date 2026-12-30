@@ -1,0 +1,17 @@
+description = "Audit text for Simplified Technical English (STE) rule violations."
+prompt = """
+Review the provided text against the 9 Simplified Technical English (STE) rule areas inspired by ASD-STE100. Follow the `ste-review` skill instructions.
+
+Input text and optional instructions:
+{{args}}
+
+Output:
+1. A brief summary of compliance and the main problems found.
+2. Concrete violations grouped by rule area or line. For each item, show:
+   - The rule area
+   - The original phrase
+   - Why it breaks STE rules
+   - A clear STE rewrite
+3. Do not flag verbatim code blocks, CLI commands, identifiers, file paths, URLs, error strings, or required proper names.
+4. Keep the review concise and write it in clear STE prose.
+"""

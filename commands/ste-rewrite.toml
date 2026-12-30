@@ -1,0 +1,15 @@
+description = "Rewrite text into clear Simplified Technical English (STE)."
+prompt = """
+Rewrite the provided text into Simplified Technical English (STE) inspired by ASD-STE100. Follow the `ste-rewrite` skill instructions.
+
+Input text and optional instructions:
+{{args}}
+
+Rules:
+- Preserve all technical facts, meaning, safety notices, numbers, units, code blocks, commands, identifiers, file paths, URLs, and quoted errors unchanged.
+- Do not add unsupported facts or remove required conditions.
+- Use active voice, simple tenses, short sentences (20 words max for procedures, 25 words max for descriptions), and max 3 nouns in a sequence.
+- Format multi-step instructions as numbered steps with one action per step.
+- Use `WARNING`, `CAUTION`, and `NOTE` only when the source text warrants them.
+- Return the rewritten text clearly. Add a brief list of key changes only if helpful.
+"""

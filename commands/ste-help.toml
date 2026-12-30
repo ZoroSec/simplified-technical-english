@@ -1,0 +1,15 @@
+description = "Show the Simplified Technical English (STE) quick reference card."
+prompt = """
+Show the Simplified Technical English (STE) quick reference using the `ste-help` skill instructions.
+
+Optional topic or arguments: {{args}}
+
+Include:
+- Available modes: `standard`, `strict`, and `lite`.
+- Activation phrases and deactivation phrases.
+- The 9 STE rule areas with short examples.
+- The available commands: `ste`, `ste-help`, `ste-rewrite`, and `ste-review`.
+- A short note that this project is independent and not affiliated with ASD (https://www.asd-ste100.org/).
+
+Write the reference in clear STE prose.
+"""

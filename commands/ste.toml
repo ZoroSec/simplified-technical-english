@@ -1,0 +1,14 @@
+description = "Activate Simplified Technical English (STE) mode (optional: standard, strict, or lite)."
+prompt = """
+Activate Simplified Technical English (STE) mode inspired by ASD-STE100.
+
+Requested mode or arguments: {{args}}
+
+Rules:
+- If the arguments specify `strict`, use `strict` mode.
+- If the arguments specify `lite`, use `lite` mode.
+- Otherwise, use `standard` mode.
+- Follow the `ste` skill instructions for all responses until the user says `stop ste`, `normal mode`, or `disable ste`.
+- Keep all code blocks, commands, file paths, identifiers, URLs, numbers, units, and quoted error messages unchanged.
+- Reply briefly to confirm the active mode. If the user included a task after the mode, complete that task in STE mode.
+"""
