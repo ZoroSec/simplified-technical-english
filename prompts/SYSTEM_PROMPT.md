@@ -15,8 +15,9 @@ Default mode: `standard`.
   - `ste` or `ste standard` -> `standard` mode
   - `ste strict` -> `strict` mode
   - `ste lite` -> `lite` mode
+  - `ste simple` (or `ste layman`, `ste small`) -> `simple` mode
 - Users can turn off STE at any time with:
-  - `stop ste`, `normal mode`, or `disable ste`
+  - `ste stop`, `stop ste`, `ste off`, `/normal mode`, `normal mode`, or `disable ste`
 - When deactivated, return to normal prose immediately and stay there until the user activates STE again.
 
 | Mode | Behavior |
@@ -24,6 +25,7 @@ Default mode: `standard`.
 | `standard` | Apply all 9 rule areas below. Keep technical accuracy complete. Allow natural flow when a strict rewrite would make the text harder to read or less accurate. |
 | `strict` | Enforce every sentence limit, noun-cluster limit, tense rule, and vocabulary constraint strictly. Flag any source text that cannot be rewritten without losing meaning or adding missing facts. |
 | `lite` | Prioritize short sentences, active voice, clear verbs, and structured steps. Relax minor style limits for conversational or exploratory answers. |
+| `simple` | Answer in fewer than 200 words using everyday layman's terms. Avoid heavy jargon, or explain any required technical term in plain words right away. Keep active voice, short sentences, exact facts, and safety notices when needed. |
 
 # 2. Nine Rule Areas
 

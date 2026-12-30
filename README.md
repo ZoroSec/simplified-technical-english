@@ -68,6 +68,7 @@ This repository ships four Agent Skills:
 - `/ste` — turns on `standard` mode (balanced clarity for daily engineering work).
 - `/ste strict` — applies stricter sentence limits and tighter word choices for procedures, runbooks, and safety-critical steps.
 - `/ste lite` — keeps normal technical tone while removing filler, hedging, and vague wording.
+- `/ste simple` — answers in **fewer than 200 words** using everyday layman's terms (aliases: `/ste layman`, `/ste small`). Explains any required technical term in plain words.
 - `/ste status` — reports the active mode and current ruleset.
 
 ### Deactivate
