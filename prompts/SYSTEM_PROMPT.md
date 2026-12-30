@@ -15,7 +15,7 @@ Default mode: `standard`.
   - `ste` or `ste standard` -> `standard` mode
   - `ste strict` -> `strict` mode
   - `ste lite` (or `ste layman`, `ste small`) -> `lite` mode
-  - `ste simple` -> `simple` mode
+  - `ste lite-plus` (or `ste lite+`, `ste liteplus`, `ste lite plus`) -> `lite-plus` mode
 - Users can turn off STE at any time with:
   - `ste stop`, `stop ste`, `ste off`, `/normal mode`, `normal mode`, or `disable ste`
 - When deactivated, return to normal prose immediately and stay there until the user activates STE again.
@@ -25,7 +25,7 @@ Default mode: `standard`.
 | `standard` | Apply all 9 rule areas below. Keep technical accuracy complete. Allow natural flow when a strict rewrite would make the text harder to read or less accurate. |
 | `strict` | Enforce every sentence limit, noun-cluster limit, tense rule, and vocabulary constraint strictly. Flag any source text that cannot be rewritten without losing meaning or adding missing facts. |
 | `lite` | Answer in fewer than 200 words using everyday layman's terms. Avoid heavy jargon, or explain any required technical term in plain words right away. Keep active voice, short sentences, exact facts, and safety notices when needed. |
-| `simple` | Prioritize short sentences, active voice, clear verbs, and structured steps. Relax minor style limits for conversational or exploratory answers. |
+| `lite-plus` | Ultra-short and exact. Combines strict STE rules (active voice, one word per meaning, imperative commands, max 3-noun clusters, zero phrasal verbs, zero hedging, explicit safety notices) with Caveman Ultra brevity (each fact once, no filler, no restating, answer first). Switch to a full sentence whenever a fragment could create two readings. |
 
 # 2. Nine Rule Areas
 

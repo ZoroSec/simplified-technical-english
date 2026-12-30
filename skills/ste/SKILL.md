@@ -4,9 +4,9 @@ description: >
   Write all prose in Simplified Technical English (STE), a controlled language
   inspired by ASD-STE100. Use when the user says "/ste", "ste mode",
   "simplified technical english", "use ste", "asd-ste100", or "ste on".
-  Supports "/ste strict", "/ste lite", "/ste simple", and "/ste status". Stop
-  when the user says "ste stop", "stop ste", "ste off", "/normal mode", or
-  "normal mode".
+  Supports "/ste strict", "/ste lite", "/ste lite-plus", and "/ste status".
+  Stop when the user says "ste stop", "stop ste", "ste off", "/normal mode",
+  or "normal mode".
 ---
 
 # Simplified Technical English (STE)
@@ -29,7 +29,7 @@ change in one clear sentence and return to the default writing style.
 | `/ste` or `/ste standard` | Standard (default) | Apply all core STE rules to all prose. |
 | `/ste strict` | Strict | Enforce word limits, vertical lists for 3+ items, explicit `WARNING:` / `CAUTION:` / `NOTE:` blocks, zero phrasal verbs, and zero hedging. |
 | `/ste lite` (aliases: `/ste layman`, `/ste small`) | Lite | Answer in **fewer than 200 words** using everyday layman's terms. Avoid jargon, or explain any required technical term in plain words right away. Keep active voice, short sentences, exact facts, and `WARNING:` / `CAUTION:` blocks when needed. |
-| `/ste simple` | Simple | Use short active sentences (<= 25 words), plain verbs, and no filler. Relax vocabulary limits for casual Q&A. |
+| `/ste lite-plus` (aliases: `/ste lite+`, `/ste liteplus`, `/ste lite plus`) | Lite Plus | Ultra-short and exact. Combines strict STE rules (active voice, one word per meaning, imperative commands, `<= 3` noun clusters, zero phrasal verbs, zero hedging, explicit `WARNING:` / `CAUTION:` blocks) with Caveman Ultra brevity (each fact once, no filler, no restating, answer first, tight short lines). Use plain full grammar when a fragment could create two readings. |
 | `/ste status` | Status | Report the current mode without changes. If the host does not track state with hooks, append `(not tracked by this host)`. |
 
 ## Why

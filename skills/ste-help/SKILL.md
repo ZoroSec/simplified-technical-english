@@ -23,7 +23,7 @@ message. The mode stays active until you stop it.
 | `/ste` or `/ste standard` | Enable full STE rules for all prose (default). |
 | `/ste strict` | Enforce word limits, vertical lists for 3+ items, explicit `WARNING:` / `CAUTION:` / `NOTE:` blocks, zero phrasal verbs, and zero hedging. |
 | `/ste lite` | Answer in **fewer than 200 words** in everyday layman's terms (aliases: `/ste layman`, `/ste small`). Explain any required technical term in simple words. |
-| `/ste simple` | Use active sentences of 25 words or fewer, plain verbs, and no filler. Relax vocabulary limits for casual Q&A. |
+| `/ste lite-plus` | Ultra-short and exact (aliases: `/ste lite+`, `/ste liteplus`). Combines strict STE rules with Caveman Ultra brevity (each fact once, zero fluff, tight lines, safety blocks when risky). |
 | `/ste status` | Report the current mode without changes. Append `(not tracked by this host)` if the host does not track state with hooks. |
 
 ## Companion Skills
