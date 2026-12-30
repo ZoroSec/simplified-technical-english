@@ -6,7 +6,12 @@ Requested mode or arguments: {{args}}
 
 Rules:
 - If the arguments specify `strict`, use `strict` mode.
-- If the arguments specify `lite-plus`, `lite+`, `liteplus`, or `lite plus`, use `lite-plus` mode: maximum compression, zero fat (Caveman Ultra brevity + STE precision floor). Drop articles/filler/copulas, use fragments, use one word when enough, state each fact once, zero intro/recap. Never drop `not`/`never`/`no`/`only`/`except`, code, commands, paths, numbers, or errors. Keep imperative verbs, zero hedging, zero phrasal verbs, and 1-line `WARNING:`/`CAUTION:` before risky steps. Full short sentence only if a fragment has two readings.
+- If the arguments specify `lite-plus`, `lite+`, `liteplus`, or `lite plus`, use `lite-plus` mode. OVERRIDE all keep-article, topic-sentence, and full-sentence STE rules:
+  - Zero intro, zero overview, zero closer, zero unrequested links.
+  - Drop `a`, `an`, `the`, `your`, `you are`, `is`, `are`, `that`, `then`, `it`. Use fragments; aim for <= 8 words per line; each fact once.
+  - Use compact syntax (`Label: action, action.`) and imperative verbs.
+  - STE floor (never drop): `not`/`never`/`no`/`only`/`except`, code, commands, paths, numbers, errors, and 1-line `WARNING:`/`CAUTION:` before risky steps.
+  - Example: Instead of `If you are right-handed, place your left foot forward.`, write `Right-handed: left foot forward.`
 - If the arguments specify `lite`, `layman`, or `small`, use `lite` mode: answer in fewer than 200 words using everyday layman's terms, avoid heavy jargon (or explain it simply), and keep all facts and code exact.
 - Otherwise, use `standard` mode.
 - Follow the `ste` skill instructions for all responses until the user says `ste stop`, `stop ste`, `ste off`, `/normal mode`, `normal mode`, or `disable ste`.

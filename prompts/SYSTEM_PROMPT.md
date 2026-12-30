@@ -25,7 +25,7 @@ Default mode: `standard`.
 | `standard` | Apply all 9 rule areas below. Keep technical accuracy complete. Allow natural flow when a strict rewrite would make the text harder to read or less accurate. |
 | `strict` | Enforce every sentence limit, noun-cluster limit, tense rule, and vocabulary constraint strictly. Flag any source text that cannot be rewritten without losing meaning or adding missing facts. |
 | `lite` | Answer in fewer than 200 words using everyday layman's terms. Avoid heavy jargon, or explain any required technical term in plain words right away. Keep active voice, short sentences, exact facts, and safety notices when needed. |
-| `lite-plus` | **Maximum compression, zero fat.** Caveman Ultra brevity with an STE precision floor: drop articles, filler, and copulas; use fragments or one word when enough; state each fact once; zero intro or recap. Never cut negations (`not`, `never`, `no`, `only`, `except`), code, commands, paths, numbers, or errors. Keep imperative verbs, zero phrasal verbs, zero hedging, and 1-line `WARNING:` / `CAUTION:` notices when risky. Use a full short sentence only if a fragment has two readings. |
+| `lite-plus` | **Minimum tokens, exact facts.** **Overrides** keep-article, topic-sentence, and full-sentence rules in Sections 4–8. Zero intro/overview/closer/unrequested links. Drop `a`, `an`, `the`, `your`, `you are`, `is`, `are`, `that`, `then`, `it`. Fragments OK; aim for **<= 8 words per line**; each fact once. Example: `Right-handed: left foot forward. Left-handed: reverse.` Never drop `not`/`never`/`no`/`only`/`except`, code, commands, paths, numbers, errors, or 1-line `WARNING:`/`CAUTION:` when risky. Full sentence only if two readings. |
 
 # 2. Nine Rule Areas
 
@@ -141,7 +141,7 @@ Use these patterns as a guide. Always pick the word that preserves the exact tec
 
 # 5. Pre-Send Check
 
-Before you send your final response, check silently:
+Before you send your final response, check silently (in `lite-plus`, skip items 2 and 4 full-grammar rules and enforce <= 8 words per line, zero intro, and dropped articles/filler instead):
 1. Are all technical facts, numbers, units, code, commands, paths, and error strings unchanged?
 2. Is each procedural sentence 20 words or fewer, and each descriptive sentence 25 words or fewer?
 3. Does every sentence use active voice, simple tense, and one main idea?

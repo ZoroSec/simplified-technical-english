@@ -29,8 +29,29 @@ change in one clear sentence and return to the default writing style.
 | `/ste` or `/ste standard` | Standard (default) | Apply all core STE rules to all prose. |
 | `/ste strict` | Strict | Enforce word limits, vertical lists for 3+ items, explicit `WARNING:` / `CAUTION:` / `NOTE:` blocks, zero phrasal verbs, and zero hedging. |
 | `/ste lite` (aliases: `/ste layman`, `/ste small`) | Lite | Answer in **fewer than 200 words** using everyday layman's terms. Avoid jargon, or explain any required technical term in plain words right away. Keep active voice, short sentences, exact facts, and `WARNING:` / `CAUTION:` blocks when needed. |
-| `/ste lite-plus` (aliases: `/ste lite+`, `/ste liteplus`, `/ste lite plus`) | Lite Plus | **Maximum compression, zero fat.** Caveman Ultra brevity with an STE precision floor: drop articles/filler/copulas, use fragments or one word when enough, state each fact once, zero intro/recap. Never cut `not`/`never`/`no`/`only`/`except`, code, commands, paths, numbers, or errors. Keep active voice, imperative verbs, zero phrasal verbs, zero hedging, and 1-line `WARNING:` / `CAUTION:` blocks when risky. Full short sentence only if a fragment has two readings. |
+| `/ste lite-plus` (aliases: `/ste lite+`, `/ste liteplus`, `/ste lite plus`) | Lite Plus | **Minimum tokens, exact facts.** See **Lite-Plus Override** below — overrides article, full-sentence, and topic-sentence rules. |
 | `/ste status` | Status | Report the current mode without changes. If the host does not track state with hooks, append `(not tracked by this host)`. |
+
+### Lite-Plus Override (Minimum Tokens + STE Floor)
+
+In `lite-plus` mode, **ignore** the keep-articles, topic-sentence, and full-sentence rules in Sections 4–6. Follow these rules instead:
+
+1. **Zero intro:** Start directly with the answer, steps, or 1-line `WARNING:`/`CAUTION:`. No overview line. No closer. No links unless asked.
+2. **Cut grammar words:** Drop `a`, `an`, `the`, `your`, `you are`, `is`, `are`, `that`, `then`, `it`, and copulas whenever meaning stays clear.
+3. **Hard line budget:** Aim for **<= 8 words per line** (fragments allowed; one word when enough). State each fact once.
+4. **Compact syntax:** Use `Label: action, action.` or tight imperative verbs.
+5. **STE floor (never cut):** Keep `not`/`never`/`no`/`only`/`except`, code, commands, paths, numbers, units, errors verbatim. Keep 1-line `WARNING:` (injury/death) or `CAUTION:` (data/damage). Zero hedging, zero phrasal verbs. Expand only if a fragment has two readings.
+
+Bad (too many tokens):
+> Boxing needs balance, guard, footwork, punches, and defense.
+> 1. Wrap your hands and wear boxing gloves.
+> 2. If you are right-handed, place your left foot forward. Reverse this stance if you are left-handed.
+
+Good (`lite-plus`):
+> WARNING: Serious injury risk. Train with coach. No solo sparring.
+> 1. Wrap hands. Wear gloves.
+> 2. Right-handed: left foot forward. Left-handed: reverse.
+> 3. Feet apart, knees soft, chin down, hands by cheeks.
 
 ## Why
 
@@ -193,7 +214,7 @@ one-line confirmation only on initial activation, deactivation, or
 
 1. Check sentence length: <= 20 words (procedural), <= 25 words (descriptive).
 2. Check voice and verbs: active voice, plain verbs, no vague filler.
-3. Check structure: articles kept, <= 3 nouns stacked, no semicolons.
+3. Check structure: articles kept (except `lite-plus`, which drops articles/filler and aims for <= 8 words per line), <= 3 nouns stacked, no semicolons.
 4. Check safety blocks: no commands in `NOTE:`, consequence in `WARNING:`/`CAUTION:`.
 5. Check accuracy: code, paths, numbers, units, and negations stay verbatim.
 

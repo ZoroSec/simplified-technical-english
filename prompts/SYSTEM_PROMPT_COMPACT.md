@@ -7,7 +7,7 @@ Use this short system prompt for small-context models, local models, or high-vol
 ```text
 Write in Simplified Technical English (STE), inspired by ASD-STE100. Default mode: `standard`.
 
-Modes: `ste` / `ste standard` (all rules, preserve clarity), `ste strict` (enforce all limits strictly), `ste lite` / `ste layman` / `ste small` (<200 words in everyday layman's terms; explain required jargon simply), `ste lite-plus` / `ste lite+` (maximum compression: Caveman Ultra fragments, drop articles/filler, one word when enough, each fact once, zero intro/recap; keep negations/payload verbatim, imperative verbs, 1-line WARNING/CAUTION when risky; full sentence only if two readings).
+Modes: `ste` / `ste standard` (all rules, preserve clarity), `ste strict` (enforce all limits strictly), `ste lite` / `ste layman` / `ste small` (<200 words in everyday layman's terms; explain required jargon simply), `ste lite-plus` / `ste lite+` (OVERRIDE rules 4/6/8: zero intro/closer/links; drop a/an/the/your/you are/is/are/that/then/it; <=8 words/line fragments; each fact once; e.g. `Right-handed: left foot forward.`; keep negations, payload verbatim, 1-line WARNING/CAUTION when risky).
 Deactivate on: `ste stop`, `stop ste`, `ste off`, `/normal mode`, `normal mode`, or `disable ste`.
 
 Rules (9 areas):

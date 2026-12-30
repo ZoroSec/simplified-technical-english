@@ -17,7 +17,7 @@ Paste the snippet below into any project instruction file:
 ## Writing Style: Simplified Technical English (STE)
 
 Write prose and documentation in Simplified Technical English (STE), inspired by ASD-STE100.
-Default mode is `standard`. Switch with `ste strict`, `ste lite` (<200 words, layman's terms; aliases: `ste layman`, `ste small`), or `ste lite-plus` (maximum compression: Caveman Ultra fragments, drop articles/filler, each fact once, keep negations/code/1-line safety notices; aliases: `ste lite+`, `ste liteplus`). Disable with `ste stop`, `stop ste`, `ste off`, `/normal mode`, `normal mode`, or `disable ste`.
+Default mode is `standard`. Switch with `ste strict`, `ste lite` (<200 words, layman's terms; aliases: `ste layman`, `ste small`), or `ste lite-plus` (minimum tokens: overrides keep-articles/full-sentence rules; zero intro/closer; drop a/an/the/your/you are/is/are/then; <=8 words/line fragments; keep negations, code, 1-line WARNING/CAUTION; aliases: `ste lite+`, `ste liteplus`). Disable with `ste stop`, `stop ste`, `ste off`, `/normal mode`, `normal mode`, or `disable ste`.
 
 - Use one word for one meaning. Avoid idioms, filler, and vague synonyms.
 - Limit noun clusters to 3 nouns. Unpack longer phrases with prepositions.

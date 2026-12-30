@@ -68,7 +68,7 @@ This repository ships four Agent Skills:
 - `/ste` — turns on `standard` mode (balanced clarity for daily engineering work).
 - `/ste strict` — applies stricter sentence limits and tighter word choices for procedures, runbooks, and safety-critical steps.
 - `/ste lite` — answers in **fewer than 200 words** using everyday layman's terms (aliases: `/ste layman`, `/ste small`). Explains any required technical term in plain words.
-- `/ste lite-plus` — **maximum compression, zero fat** (aliases: `/ste lite+`, `/ste liteplus`). Caveman Ultra brevity (fragments, drop articles/filler, one word when enough, each fact once) with an STE precision floor (exact facts, imperative verbs, negations kept, 1-line `WARNING:`/`CAUTION:` when risky).
+- `/ste lite-plus` — **minimum tokens, exact facts** (aliases: `/ste lite+`, `/ste liteplus`). Overrides full-sentence and keep-article rules: zero intro/closer, drops `a`/`the`/`your`/`you are`/`is`/`are`/`then`, <=8 words/line fragments, each fact once. Keeps negations, code/numbers verbatim, and 1-line `WARNING:`/`CAUTION:` when risky.
 - `/ste status` — reports the active mode and current ruleset.
 
 ### Deactivate
