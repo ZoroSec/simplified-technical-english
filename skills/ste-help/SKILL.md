@@ -10,6 +10,12 @@ description: >
 Output the reference card below in clean Simplified Technical English. Do not
 change the active session mode.
 
+## Session Persistence
+
+When you run `/ste` (or turn on a mode below), the agent answers **every
+reply in that chat** in STE. You do not need to repeat the command on each
+message. The mode stays active until you stop it.
+
 ## Modes
 
 | Command | Effect |
@@ -27,13 +33,19 @@ change the active session mode.
 | `/ste-review` | Audit text, docs, or PR descriptions against STE rules without rewriting them. |
 | `/ste-help` | Show this reference card without changing the active mode. |
 
-## Deactivation
+## How to Stop STE Mode
 
-Say any of these phrases to exit STE mode:
+Say any of these commands or phrases to stop STE mode:
 
+- `"ste stop"`
 - `"stop ste"`
 - `"ste off"`
+- `"/normal mode"`
 - `"normal mode"`
+
+**What happens when you stop:** The agent turns off all STE rules, confirms the
+change in one sentence, and returns to its default writing style for future
+replies in that chat. You can turn STE on again anytime with `/ste`.
 
 ## Key Rules
 

@@ -72,7 +72,7 @@ This repository ships four Agent Skills:
 
 ### Deactivate
 
-Say `"stop ste"`, `"ste off"`, or `"normal mode"` to stop STE mode and return to default responses.
+Say `"ste stop"`, `"stop ste"`, `"ste off"`, `"/normal mode"`, or `"normal mode"` to stop STE mode. The agent confirms the change in one sentence and returns to its default writing style.
 
 ## Compatibility Matrix
 

@@ -5,7 +5,7 @@ description: >
   inspired by ASD-STE100. Use when the user says "/ste", "ste mode",
   "simplified technical english", "use ste", "asd-ste100", or "ste on".
   Supports "/ste strict", "/ste lite", and "/ste status". Stop when the user
-  says "stop ste", "ste off", or "normal mode".
+  says "ste stop", "stop ste", "ste off", "/normal mode", or "normal mode".
 ---
 
 # Simplified Technical English (STE)
@@ -17,8 +17,9 @@ free at https://www.asd-ste100.org/.
 ## Persistence
 
 Apply STE rules to every response for the full chat session. Keep the active
-mode until the user says `"stop ste"`, `"ste off"`, or `"normal mode"`. When
-the user deactivates STE, confirm the change in one clear sentence.
+mode until the user says `"ste stop"`, `"stop ste"`, `"ste off"`,
+`"/normal mode"`, or `"normal mode"`. When the user stops STE, confirm the
+change in one clear sentence and return to the default writing style.
 
 ## Modes
 
