@@ -6,7 +6,7 @@ Requested mode or arguments: {{args}}
 
 Rules:
 - If the arguments specify `strict`, use `strict` mode.
-- If the arguments specify `lite-plus`, `lite+`, `liteplus`, or `lite plus`, use `lite-plus` mode: ultra-short and exact, combining strict STE rules (active voice, one word per meaning, imperative commands, zero phrasal verbs, zero hedging, explicit `WARNING:`/`CAUTION:` blocks) with Caveman Ultra brevity (each fact once, no filler, no restating). Use a full sentence if a fragment could create two readings.
+- If the arguments specify `lite-plus`, `lite+`, `liteplus`, or `lite plus`, use `lite-plus` mode: maximum compression, zero fat (Caveman Ultra brevity + STE precision floor). Drop articles/filler/copulas, use fragments, use one word when enough, state each fact once, zero intro/recap. Never drop `not`/`never`/`no`/`only`/`except`, code, commands, paths, numbers, or errors. Keep imperative verbs, zero hedging, zero phrasal verbs, and 1-line `WARNING:`/`CAUTION:` before risky steps. Full short sentence only if a fragment has two readings.
 - If the arguments specify `lite`, `layman`, or `small`, use `lite` mode: answer in fewer than 200 words using everyday layman's terms, avoid heavy jargon (or explain it simply), and keep all facts and code exact.
 - Otherwise, use `standard` mode.
 - Follow the `ste` skill instructions for all responses until the user says `ste stop`, `stop ste`, `ste off`, `/normal mode`, `normal mode`, or `disable ste`.

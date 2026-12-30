@@ -25,7 +25,7 @@ Default mode: `standard`.
 | `standard` | Apply all 9 rule areas below. Keep technical accuracy complete. Allow natural flow when a strict rewrite would make the text harder to read or less accurate. |
 | `strict` | Enforce every sentence limit, noun-cluster limit, tense rule, and vocabulary constraint strictly. Flag any source text that cannot be rewritten without losing meaning or adding missing facts. |
 | `lite` | Answer in fewer than 200 words using everyday layman's terms. Avoid heavy jargon, or explain any required technical term in plain words right away. Keep active voice, short sentences, exact facts, and safety notices when needed. |
-| `lite-plus` | Ultra-short and exact. Combines strict STE rules (active voice, one word per meaning, imperative commands, max 3-noun clusters, zero phrasal verbs, zero hedging, explicit safety notices) with Caveman Ultra brevity (each fact once, no filler, no restating, answer first). Switch to a full sentence whenever a fragment could create two readings. |
+| `lite-plus` | **Maximum compression, zero fat.** Caveman Ultra brevity with an STE precision floor: drop articles, filler, and copulas; use fragments or one word when enough; state each fact once; zero intro or recap. Never cut negations (`not`, `never`, `no`, `only`, `except`), code, commands, paths, numbers, or errors. Keep imperative verbs, zero phrasal verbs, zero hedging, and 1-line `WARNING:` / `CAUTION:` notices when risky. Use a full short sentence only if a fragment has two readings. |
 
 # 2. Nine Rule Areas
 
